@@ -1,0 +1,3 @@
+# **Introdução**
+***
+No contexto educacional, a gestão eficiente das avaliações é fundamental para garantir um processo educativo sólido. Com o aumento das demandas educacionais e a necessidade de um gerenciamento mais eficiente, um aplicativo de gerenciamento de provas se torna uma ferramenta crucial para professores. Este projeto busca explorar a criação de um aplicativo que auxilie os educadores no planejamento, criação, administração e análise de provas.
