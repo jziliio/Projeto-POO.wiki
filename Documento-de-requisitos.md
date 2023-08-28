@@ -4,7 +4,7 @@ O Aplicativo de Gerenciamento de Provas é uma solução desenvolvida para agili
 # 2. Escopo:
 O aplicativo de gerenciamento de provas abrange os seguintes recursos:
 
-## Criando Provas:
+Criando Provas:
 
 Ele permite que os usuários criem testes com diversos tipos de questões, incluindo múltipla escolha, verdadeiro ou falso, resposta curta e dissertativa.
 Oferece opções para definir pontos, níveis de dificuldade e categorias para cada questão. Suporta adição de instruções e informações gerais sobre o exame.
