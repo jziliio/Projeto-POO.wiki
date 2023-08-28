@@ -25,11 +25,11 @@ Permite que os instrutores avaliem respostas abertas, redações e outros tipos 
 # 3. Objetivo:
 O Aplicativo de Gerenciamento de Exames visa simplificar e melhorar o processo de criação, administração e avaliação de exames. Seu objetivo principal é:
 
-## Eficiência: Simplifique a criação de testes permitindo que os instrutores selecionem perguntas de um banco de perguntas ou criem novas perguntas intuitivamente. Automatize a avaliação de questões de múltipla escolha e verdadeiro ou falso, economizando tempo dos instrutores.
+Eficiência: Simplifique a criação de testes permitindo que os instrutores selecionem perguntas de um banco de perguntas ou criem novas perguntas intuitivamente. Automatize a avaliação de questões de múltipla escolha e verdadeiro ou falso, economizando tempo dos instrutores.
 
-## Precisão: Garanta a precisão na avaliação das respostas dos alunos e minimize o erro humano. Forneça estatísticas detalhadas de desempenho para instrutores e alunos.
+Precisão: Garanta a precisão na avaliação das respostas dos alunos e minimize o erro humano. Forneça estatísticas detalhadas de desempenho para instrutores e alunos.
 
-## Acessibilidade: Ofereça uma plataforma digital acessível a qualquer hora e em qualquer lugar e melhore a comodidade para instrutores e alunos.
+Acessibilidade: Ofereça uma plataforma digital acessível a qualquer hora e em qualquer lugar e melhore a comodidade para instrutores e alunos.
 
 # 4. Requisitos não funcionais:
 
