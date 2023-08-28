@@ -1,8 +1,12 @@
 # 1. Introdução:
 O Aplicativo de Gerenciamento de Provas é uma solução desenvolvida para agilizar e simplificar o processo de criação, gerenciamento e avaliação de testes em ambientes educacionais. Este documento detalha os requisitos funcionais e não funcionais, o escopo e a finalidade desta aplicação.
+***
+
 
 # 2. Escopo:
 O aplicativo de gerenciamento de provas abrange os seguintes recursos:
+***
+
 
 Criando Provas:
 
@@ -33,6 +37,8 @@ Permite que os instrutores avaliem respostas abertas, redações e outros tipos 
 
 # 3. Objetivo:
 O Aplicativo de Gerenciamento de Exames visa simplificar e melhorar o processo de criação, administração e avaliação de exames. Seu objetivo principal é:
+***
+
 
 Eficiência: Simplifique a criação de testes permitindo que os instrutores selecionem perguntas de um banco de perguntas ou criem novas perguntas intuitivamente. Automatize a avaliação de questões de múltipla escolha e verdadeiro ou falso, economizando tempo dos instrutores.
 ***
@@ -47,6 +53,8 @@ Acessibilidade: Ofereça uma plataforma digital acessível a qualquer hora e em 
 
 
 # 4. Requisitos não funcionais:
+***
+
 
 Segurança: Proteja os dados pessoais e acadêmicos dos alunos com medidas de segurança robustas, como criptografia de dados.
 ***
