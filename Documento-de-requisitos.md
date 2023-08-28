@@ -9,17 +9,17 @@ O aplicativo de gerenciamento de provas abrange os seguintes recursos:
 Ele permite que os usuários criem testes com diversos tipos de questões, incluindo múltipla escolha, verdadeiro ou falso, resposta curta e dissertativa.
 Oferece opções para definir pontos, níveis de dificuldade e categorias para cada questão. Suporta adição de instruções e informações gerais sobre o exame.
 
-## Banco de dados de consulta: 
+Banco de dados de consulta: 
 Permite que os usuários criem e salvem um banco de questões para referência futura. Permite categorização e marcação de perguntas para fácil busca e seleção durante a criação do teste.
 
-## Cronograma de exames: 
+Cronograma de exames: 
 Permite que os instrutores agendem datas e horários dos testes.
 
-## Classificação automática: 
+Classificação automática: 
 Executa pontuação automática de questões de múltipla escolha e verdadeiro ou falso.
 Ele calcula automaticamente a pontuação total do aluno com base nas respostas corretas e nos pesos das perguntas.
 
-## Avaliação manual: 
+Avaliação manual: 
 Permite que os instrutores avaliem respostas abertas, redações e outros tipos de perguntas que exigem feedback humano. Facilita a avaliação e feedback detalhado aos alunos.
 
 # 3. Objetivo:
